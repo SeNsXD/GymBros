@@ -1,5 +1,6 @@
 <div align="center">
   <img src="assets/hero.webp" alt="GymBros fitness tracker preview" width="100%" />
+  <img src="assets/icon.webp" width="88" alt="GymBros logo" />
   <h1>GymBros</h1>
   <p><strong>Your go-to fitness tracker for Android.</strong></p>
   <p>Log workouts, track daily activity and turn training consistency into progress you can see.</p>
@@ -15,38 +16,39 @@
   </p>
 </div>
 
-## What's new in 6.0
-
-### Step counter and live routes · Beta
-
-GymBros counts steps while open using device step sensors, with an accelerometer fallback during active sessions. Optional all-day sync helps catch up after the screen is off. Set a daily goal, see a seven-day chart and expand each day to review saved routes and sessions.
-
-Start a walk or run to see your GPS trail, distance, elapsed time, live and average pace, calories and steps. A foreground notification keeps the session visible, and checkpoints help recover interrupted sessions. Distance contributes to the daily cardio goal. Step data, routes and preferences are included in encrypted Google Drive backups.
-
-### Post-run summaries and share cards
-
-Completed sessions receive an editable name and save their stats and music log. Choose a dark map card or use a photo, then drag and zoom the route and stats, choose an accent color and toggle individual details. Export a 1080 × 1920 PNG to Pictures or share it with another app.
-
-### Daily quests and My Stats
-
-The redesigned quest sheet shows completion, remaining XP and individual quest progress. My Stats brings streaks, level and XP milestones together with lifetime totals for training time, workouts, personal records, distance, cardio, water and songs played. Save or share the full stats page as an image.
-
-### Smarter exercise selection
-
-Add Exercise and Replace Exercise surface frequently completed movements first. Replacement suggestions highlight similar movements and equipment variations. Turn suggestions on or off under Profile → Preferences.
-
-### Other improvements
-
-Spotify seek and playback progress now stay in sync more reliably. Workout reordering has a clear Done action, and set editing handles the keyboard more cleanly. Home cards and navigation received visual refinements.
-
 ## Core features
 
-- **Workout logging** — Start strength or cardio sessions, add exercises and sets, save layouts and review past workouts.
-- **Progress** — Compare sessions and review performance, personal records and body-weight trends.
-- **Hydration** — Log water and follow your daily target.
-- **Spotify** — Control playback during training, browse playlists and search for music.
-- **Home and widget** — Customize home cards and activity ring slots, including the beta step counter.
-- **Backup** — Restore training data from an encrypted backup in your private Google Drive app data folder.
+### Workout logging
+
+Start strength or cardio sessions, add exercises and record sets, reps and weights. Save reusable layouts, reorder exercises during a session and revisit completed workouts.
+
+### Exercise library
+
+Browse movements by muscle group and equipment. Frequently used exercises appear first, and optional replacement suggestions help you find similar movements.
+
+### Steps and outdoor sessions
+
+The beta step counter uses device sensors to track daily steps and goals. Start a walk or run to record a GPS route, distance, time, pace, calories and steps. Review saved sessions and weekly activity history.
+
+### Progress and daily quests
+
+Compare workouts, review personal records and follow training and body-weight trends. My Stats brings lifetime totals, streaks and XP milestones together. Daily quests help you track goals and earn XP.
+
+### Hydration
+
+Set a daily water target and log intake with quick actions from the dashboard.
+
+### Spotify controls
+
+Play, pause, skip and seek through Spotify tracks during training. Search for music or select a playlist from the player.
+
+### Share cards
+
+Create a route card or place session stats over a photo. Adjust the layout, choose which details appear and export or share the result as an image.
+
+### Google Drive backup
+
+Back up and restore training data, including step history and saved routes, through encrypted storage in your private Google Drive app data folder.
 
 ## Screenshots
 
