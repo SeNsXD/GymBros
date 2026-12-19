@@ -1,112 +1,71 @@
 <div align="center">
-
+  <img src="assets/hero.webp" alt="GymBros fitness tracker preview" width="100%" />
   <h1>GymBros</h1>
-
-  <p align="center">
-    <strong>A modern Android fitness app that makes tracking workouts engaging.</strong><br />
-    Log sets, reps, PRs, and cardio with in-workout Spotify controls, quest leveling, and cloud backup.
+  <p><strong>Your go-to fitness tracker for Android.</strong></p>
+  <p>Log workouts, track daily activity and build training habits with quests, music and progress insights.</p>
+  <p>
+    <a href="https://github.com/SeNsXD/GymBros/releases/download/v5.0/GymBros.5.0.apk"><strong>Download APK · v5.0</strong></a>
+    &nbsp;·&nbsp; <a href="https://github.com/SeNsXD/GymBros/releases/tag/v5.0">Release notes</a>
+    &nbsp;·&nbsp; <a href="#screenshots">Screenshots</a>
   </p>
-
-  <p align="center">
-    <a href="https://github.com/SeNsXD/GymBros/releases/tag/v5.0"><img src="https://img.shields.io/badge/Release-v5.0%20(Arctic)-10b981?style=for-the-badge&logo=android&logoColor=white" alt="Latest Release v5.0"></a>
-    <a href="#"><img src="https://img.shields.io/badge/Platform-Android%2012%2B-0D0F12?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android 12+"></a>
-    <a href="#"><img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"></a>
-    <a href="#"><img src="https://img.shields.io/badge/Music-Spotify%20Remote-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Remote"></a>
-    <a href="#"><img src="https://img.shields.io/badge/Backup-Encrypted%20Google%20Drive-f59e0b?style=for-the-badge" alt="Google Drive Backup"></a>
+  <p>
+    <img src="https://img.shields.io/badge/Android-12%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 12+" />
+    <img src="https://img.shields.io/badge/Version-5.0%20Arctic-10b981?style=flat-square" alt="Version 5.0 Arctic" />
+    <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   </p>
-
-  <p align="center">
-    <a href="https://github.com/SeNsXD/GymBros/releases/download/v5.0/GymBros.5.0.apk"><strong>⚡ Download Latest APK (v5.0)</strong></a>
-    &nbsp;&bull;&nbsp;
-    <a href="#features"><strong>Features</strong></a>
-    &nbsp;&bull;&nbsp;
-    <a href="#screenshots"><strong>Screenshots</strong></a>
-    &nbsp;&bull;&nbsp;
-    <a href="#tech-stack"><strong>Tech Stack</strong></a>
-    &nbsp;&bull;&nbsp;
-    <a href="#installation"><strong>Installation</strong></a>
-  </p>
-
 </div>
 
-<br />
+## Features
+
+| Training | Daily activity |
+| --- | --- |
+| Log exercises, sets, reps, weights and personal records. Save layouts and review past workouts. | Track steps, runs, water intake and body weight alongside daily goals. |
+| Compare workouts and explore performance and personal stats. | Complete daily and weekly quests, earn XP and maintain streaks. |
+
+- **Music during workouts** — Control Spotify playback from the workout experience.
+- **Encrypted backup** — Back up training data to your private Google Drive app data folder.
+- **Gym checklist** — Keep track of items before heading to the gym.
+- **Material 3** — A dark-first interface with clear charts and quick actions.
 
 ## Screenshots
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/2572ffa6-00dc-495f-a39e-78956d85e71f" width="31%" alt="GymBros Workout Tracking Screen" />
-  &nbsp;
-  <img src="https://github.com/user-attachments/assets/a241f8db-eee4-4186-b4be-5413d0485b57" width="31%" alt="GymBros Quests & Stats Screen" />
-  &nbsp;
-  <img src="https://github.com/user-attachments/assets/89effbf7-8dd1-4945-94bc-7da20fb22c89" width="31%" alt="GymBros Spotify Player Integration" />
+  <img src="assets/01-home.webp" width="24%" alt="Home dashboard" />
+  <img src="assets/02-workout.webp" width="24%" alt="Workout overview" />
+  <img src="assets/03-start-workout.webp" width="24%" alt="Start workout" />
+  <img src="assets/04-active-workout.webp" width="24%" alt="Active workout" />
+  <img src="assets/05-workout-complete.webp" width="24%" alt="Workout complete" />
+  <img src="assets/06-saved-layouts.webp" width="24%" alt="Saved layouts" />
+  <img src="assets/07-add-exercise.webp" width="24%" alt="Add exercise" />
+  <img src="assets/08-past-workouts.webp" width="24%" alt="Past workouts" />
+  <img src="assets/09-performance.webp" width="24%" alt="Performance" />
+  <img src="assets/10-workout-comparison.webp" width="24%" alt="Workout comparison" />
+  <img src="assets/11-my-stats.webp" width="24%" alt="My stats" />
+  <img src="assets/12-daily-quest.webp" width="24%" alt="Daily quest" />
+  <img src="assets/13-water.webp" width="24%" alt="Water tracking" />
+  <img src="assets/14-progress.webp" width="24%" alt="Progress" />
+  <img src="assets/15-run-tracker.webp" width="24%" alt="Run tracker" />
+  <img src="assets/16-music-player.webp" width="24%" alt="Music player" />
+  <img src="assets/17-gym-checklist.webp" width="24%" alt="Gym checklist" />
+  <img src="assets/18-profile.webp" width="24%" alt="Profile" />
+  <img src="assets/19-splash.webp" width="24%" alt="Splash screen" />
 </div>
 
-<br />
+## Tech stack
 
-## Features
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏋️‍♂️ Complete Workout Logging</h3>
-      <p>Log exercises, sets, reps, weights, and personal records (PRs) with zero friction. Includes dedicated trackers for cardio sessions, daily water intake, and body weight progression.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎵 In-Workout Spotify Integration</h3>
-      <p>Full control over your soundtrack without leaving the workout screen. Swipe songs to queue, switch playlists on the fly, and access music controls directly from the rest timer countdown.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎮 Daily Quests &amp; Leveling</h3>
-      <p>Turn training into an RPG. Complete daily and weekly training quests, earn XP, maintain streaks, and level up as you stay consistent.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⏱️ Move Time Rings</h3>
-      <p>Visual time targets with dual modes: <b>Reach Goal</b> or <b>Stay Under</b> (session time limits). Rings adapt in real time to your active session pace and daily activity percent.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ Encrypted Cloud Backup</h3>
-      <p>Sync your routines, workout history, and personal records securely to your private Google Drive AppData folder with client-side encryption.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎨 Modern Material 3 Design</h3>
-      <p>Clean, dark-first aesthetic built with Jetpack Compose. Fast animations, high-contrast readability in gym lighting, and customizable home cards.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## Tech Stack
-
-- **Platform:** Android 12+ (SDK 31+)
-- **Language:** Kotlin
-- **UI Toolkit:** Jetpack Compose (Material 3)
-- **Audio Integration:** Spotify App Remote SDK + Spotify Auth
-- **Storage & Backup:** Google Drive REST API (`appDataFolder`) + Coroutines Play Services
-- **Architecture:** MVVM with Kotlin Coroutines &amp; Flow
-
----
+- Android 12+ (SDK 31+), Kotlin and Jetpack Compose with Material 3
+- MVVM, Kotlin Coroutines and Flow
+- Spotify App Remote SDK and Spotify Auth
+- Google Drive REST API for encrypted backup
 
 ## Installation
 
-Grab the verified APK directly from **GitHub Releases**:
+1. Download [GymBros.5.0.apk](https://github.com/SeNsXD/GymBros/releases/download/v5.0/GymBros.5.0.apk) from the release.
+2. Open the APK and allow installation from your browser or file manager if Android asks.
+3. Launch GymBros. Cloud backup is optional.
 
-1. Download [`GymBros.5.0.apk`](https://github.com/SeNsXD/GymBros/releases/download/v5.0/GymBros.5.0.apk) from the [Latest Release](https://github.com/SeNsXD/GymBros/releases/tag/v5.0).
-2. Tap the downloaded file and allow **"Install unknown apps"** if prompted by Android.
-3. Open GymBros — no mandatory cloud account or subscription required.
+## Community and support
 
----
+Share feedback on [Discord](https://discord.gg/X9b6TSYdVk) or open a [GitHub issue](https://github.com/SeNsXD/GymBros/issues).
 
-## Community & Support
-
-Have questions, feedback, or ideas? Join our [Discord Server](https://discord.gg/X9b6TSYdVk) or open an issue on GitHub.
-
----
-
-<div align="center">
-  <sub>Part of the <a href="https://github.com/SeNsXD"><b>xdNOT-Labs</b></a> collection. Building things for the fun of it.</sub>
-</div>
+<p align="center">Part of <a href="https://github.com/SeNsXD"><strong>xdNOT-Labs</strong></a>.</p>
